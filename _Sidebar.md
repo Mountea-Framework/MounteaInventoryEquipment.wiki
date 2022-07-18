@@ -7,4 +7,5 @@
 * * * [Inventory Manager](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Manager)
 * * * [Inventory Component](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Component)
 * * * [Inventory Item Component](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Component)
+* * [Objects](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Objects)
 * * [Interfaces](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Interfaces)
