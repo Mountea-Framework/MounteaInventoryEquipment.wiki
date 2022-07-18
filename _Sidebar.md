@@ -1,2 +1,3 @@
 * [Home](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Home)
-* * [Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)</li>
+* * [Inventory Setup](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/How-to-Setup-Inventory)
+* * [Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)
