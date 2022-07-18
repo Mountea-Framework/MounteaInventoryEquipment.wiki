@@ -1,7 +1,2 @@
-<ul>
-  <li>Home
-    <ul>
-      <li>[Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)</li>
-    </ul>
-</li>
-</ul>
+[Home](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Home)
+[Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)</li>
