@@ -3,3 +3,4 @@
 * * [Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)
 * * * [Inventory Manager](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Manager)
 * * * [Inventory Component](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Component)
+* * * [Inventory Item Component](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Component)
