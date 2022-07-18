@@ -9,4 +9,5 @@
 * * * [Inventory Item Component](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Component)
 * * [Objects](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Objects)
 * * * [Inventory Item](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Object)
+* * * [Data Assets](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Data-Assets)
 * * [Interfaces](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Interfaces)
