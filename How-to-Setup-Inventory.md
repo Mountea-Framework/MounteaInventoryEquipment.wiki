@@ -15,7 +15,7 @@ In C++ `Constructor` of your `GameState` class add those lines:
 You will need to add header include in the top, where other includes are:
 `#include "Components/InventoryManagerComponent.h"`
 
-#### Blueprint
+### Blueprint
 ...
 
 ## How to setup Inventory Component.
