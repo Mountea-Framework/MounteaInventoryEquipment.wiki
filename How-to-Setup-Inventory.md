@@ -5,8 +5,9 @@ Attach Inventory Manager to `GameState` used with `GameMode`.
 
 #### .h
 In the `protected` section (this is not necessary, however, I suggest placing the Variable in the `protected` section) add this line:
-`UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category="Inventory")`
-`class UInventoryManagerComponent* InventoryManager = nullptr;`
+
+`UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category="Inventory")
+class UInventoryManagerComponent* InventoryManager = nullptr;`
 
 #### .cpp
 In C++ `Constructor` of your `GameState` class add those lines:
