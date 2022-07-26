@@ -20,9 +20,29 @@ You will need to add header include in the top, where other includes are:
 Adding a new Component in Blueprint is faster and easier.
 Open your `GameState` class, select `Add Component` and find `Inventory Manager Component`.
 
+***
+
 ## How to setup Inventory Component.
 
+Attach Inventory Component to `PlayerController` used with `GameMode`.
+### C++
 
+#### .h
+In the `protected` section (this is not necessary, however, I suggest placing the Variable in the `protected` section) add this line:
+
+`UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Inventory")`
+`class UInventoryComponent* InventoryComponent = nullptr;`
+
+#### .cpp
+In C++ `Constructor` of your `PlayerController` class add those lines:
+`InventoryComponent = CreateDefaultSubobject<UInventoryComponent>(TEXT("InventoryComponent"));`
+
+You will need to add header include in the top, where other includes are:
+`#include "Components/InventoryComponent.h"`
+
+### Blueprint
+Adding a new Component in Blueprint is faster and easier.
+Open your `PlayerController` class, select `Add Component` and find `Inventory Component`.
 
 ## How to setup Inventory Widgets.
 
