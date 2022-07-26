@@ -48,6 +48,10 @@ Open your `PlayerController` class, select `Add Component` and find `Inventory C
 
 ## How to setup Inventory Widgets.
 
+In order to make all Widgets work, there are two steps required.
+
 ### GameState Subclasses
+You can use the provided GameState class which comes with the ActorInventoryPlugin to learn how to set up Widget Subclasses.
 
 ### PlayerController
+You can use the provided PlayerController which comes with the ActorInventoryPlugin to learn how to set up Player Controller showing/hiding widgets and storing pointers.
