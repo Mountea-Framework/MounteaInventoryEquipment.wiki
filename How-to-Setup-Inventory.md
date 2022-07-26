@@ -16,7 +16,8 @@ You will need to add header include in the top, where other includes are:
 `#include "Components/InventoryManagerComponent.h"`
 
 ### Blueprint
-...
+Adding a new Component in Blueprint is faster and easier.
+Open your `GameState` class, select `Add Component` and find `Inventory Manager Component`.
 
 ## How to setup Inventory Component.
 
