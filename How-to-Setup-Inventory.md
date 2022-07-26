@@ -44,6 +44,10 @@ You will need to add header include in the top, where other includes are:
 Adding a new Component in Blueprint is faster and easier.
 Open your `PlayerController` class, select `Add Component` and find `Inventory Component`.
 
+***
+
 ## How to setup Inventory Widgets.
 
+### GameState Subclasses
 
+### PlayerController
