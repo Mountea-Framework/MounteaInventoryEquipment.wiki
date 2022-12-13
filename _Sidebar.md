@@ -16,3 +16,4 @@
 * * [Interfaces](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Interfaces)
 * * * [Actor Inventory Interface](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Actor-Inventory-Interface)
 * * * [Actor Inventory Spawnable Interface](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/ActorInventorySpawnableInterface)
+* * [Collision Setup](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Collision-Setup)
