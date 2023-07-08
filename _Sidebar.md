@@ -8,6 +8,7 @@
 * * * [Inventory Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Component) 
 * * [Objects](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Objects)
 * * * [Inventory Item](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Object)
+* * * * [Inventory Item Config](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Item-Config)
 * * * [Inventory Actions](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Key-Action)
 * * * [Data Assets](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Data-Assets)
 * * * * [Inventory Category](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Category)
