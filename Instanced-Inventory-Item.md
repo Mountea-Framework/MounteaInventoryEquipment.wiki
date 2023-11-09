@@ -21,7 +21,7 @@ Think of `UMounteaInstancedItem` as a virtual box inside a video game that can h
 ### Keeping Track of the Item
 - `InstanceID`: A special number that's different for every item, like a serial number.
 - `Quantity`: How many of this item you have.
-- `ItemFlags`: These are like sticky notes on the item that say what it can do or what it is.
+- `ItemFlags`: These are like sticky notes on the item that say what it can do or what it is, it can be something like "Equipped" or "Enhanced".
 
 ### Behind the Scenes
 - `RepKey`: A secret code used to make sure the game shows the same thing to all players, even on different computers.
