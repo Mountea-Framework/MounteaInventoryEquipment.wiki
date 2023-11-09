@@ -1,4 +1,4 @@
-# UMounteaInstancedItem Documentation
+# UMounteaInstancedItem
 
 `UMounteaInstancedItem` is a class that represents an instance of an item in the Mountea inventory system. It handles the initialization, replication, and state management of inventory items.
 
