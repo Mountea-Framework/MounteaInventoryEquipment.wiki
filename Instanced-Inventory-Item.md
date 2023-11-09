@@ -1,14 +1,14 @@
 # UMounteaInstancedItem
 
 ## What is UMounteaInstancedItem?
-Think of `UMounteaInstancedItem` as a virtual box inside a video game that can hold a special game item. This box knows all about the item it holds, like how many there are, where it came from, and special tags (like labels) that describe what the item can do.
+Imagine you're playing a video game and you find a magic sword. Now, this isn't just any magic sword; it's a one-of-a-kind sword with its own story, stats, and special powers. `UMounteaInstancedItem` is like the identity card for that exact sword. It's not just a template; it's the specific sword you're swinging around in the game.
 
 ## What Can It Do?
-- **Hold an Item**: It can keep track of an item in the game.
-- **Know the Item's Story**: It knows if the item was picked from a list (like a menu in a game) or if it was created on the spot.
-- **Count Items**: It can count how many of the same item you have.
-- **Remember Details**: It knows specific details about the item, like if it's a 'fire' item or a 'water' item.
-- **Get Noticed When Changed**: It can tell other parts of the game when the item has been added, taken away, or changed in some way.
+- **Unique Identity**: Each `UMounteaInstancedItem` is like a unique item in your game's level. Even if two swords look alike, each has its own special details and history.
+- **Track Origins**: It knows whether your sword was created using a template (like `UMounteaInventoryItemBase`) or if it was picked from a list of possible swords.
+- **Keep Count**: If by some magic you can clone your sword, this system will keep track of how many copies you have.
+- **Store Details**: It remembers all the cool stuff about your sword, like enchantments or if it's forged with dragon fire.
+- **Update Others**: It sends out alerts to the game when you pick up the sword, drop it, or when anything about it changes.
 
 ## Important Parts of UMounteaInstancedItem
 
