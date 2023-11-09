@@ -48,16 +48,6 @@ Think of `UMounteaInstancedItem` as a virtual box inside a video game that can h
 - `IsFlagSet`: Checking if a specific sticky note is on the item.
 - `AreFlagsSet`: Making sure certain sticky notes are all there.
 
-## Special Notes for New Coders
-
-- `Macros`: Think of macros like shortcuts or auto-fill that help coders write less and do more. Here, `LOCTEXT_NAMESPACE` is a shortcut that helps us when we want to show messages in different languages inside the game.
-- When we talk about items being 'replicated', it means making sure that every player in the game sees the same thing, even if they are playing on different devices or in different places.
-
----
-
-Remember, this is a basic guide to what `UMounteaInstancedItem` does in a video game. It's a way to understand the role of this special virtual box without getting into the complicated coding details. Just like you learn the alphabet before you write stories, this is a starting point to learn about coding before you create your own games!
-
-
 ## Flow
 ```mermaid
 flowchart TD;
