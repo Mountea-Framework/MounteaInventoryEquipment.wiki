@@ -1,4 +1,5 @@
-graph TD
+```mermaid
+flowchart TD;
     InitializeNewItem --> |True| SetWorld
     InitializeNewItem --> |True| SetSourceItemOrTable
     InitializeNewItem --> |False| End[End Function]
@@ -31,3 +32,4 @@ graph TD
     MarkDirtyForReplication --> Replicate
     Replicate --> |Network| OnRep_Item
     Replicate --> |Network| OnRep_Quantity
+```
