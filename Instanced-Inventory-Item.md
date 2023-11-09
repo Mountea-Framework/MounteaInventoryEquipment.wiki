@@ -55,7 +55,6 @@ flowchart TD;
     InitializeNewItem --> |True| SetSourceItemOrTable
     InitializeNewItem --> |False| End[End Function]
 
-    SetWorld --> SetValidData
     SetSourceItemOrTable --> |SourceItem| SetSourceItem
     SetSourceItemOrTable --> |SourceTable| SetSourceTable
     SetSourceItemOrTable --> |None| End
@@ -63,14 +62,10 @@ flowchart TD;
     SetSourceTable --> SetValidData
 
     SetValidData --> |True| OnItemBeginPlay
-    SetValidData --> |True| OnItemInitialized
-    SetValidData --> |True| TraceLifetimeBegin
-    SetValidData --> |False| LogError
-    SetValidData --> |False| DestroyItem
+    OnItemBeginPlay --> OnItemInitialized
+    SetValidData --> |False| LogError --> DestroyItem
 
-    OnItemBeginPlay --> TraceLifetimeBegin
     OnItemInitialized --> TraceLifetimeBegin
-    LogError --> DestroyItem
 
     UpdateQuantity --> MarkDirtyForReplication
     AddItemFlag --> MarkDirtyForReplication
