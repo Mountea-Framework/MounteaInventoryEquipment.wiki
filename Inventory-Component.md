@@ -1,35 +1,48 @@
 # Flow
 ```mermaid
 graph TD
-    A[AddItemToInventory_Implementation] -->|Not Authority| B(AddItemToInventory_Server)
-    A -->|Authority| C[Process Add Item Logic]
-    C --> D{Item Added Successfully?}
-    D -->|Yes| E[Broadcast OnItemAdded]
-    E --> F[Broadcast OnInventoryUpdated]
-    D -->|No| G[Handle Failure]
+    A[Start] -->|BeginPlay| B[Bind Functions]
+    B --> C[Set Default Properties]
+    C --> D[Wait for Calls]
+    
+    D --> E[AddItemToInventory_Implementation]
+    E -->|Check Authority| F[Server or Local Decision]
+    F -->|Local| G[Add Locally]
+    G --> H[Check Add Conditions]
+    H -->|Success| I[Broadcast OnItemAdded]
+    I --> J[Broadcast OnInventoryUpdated]
+    H -->|Failure| K[Handle Add Failure]
+    F -->|Server| L[AddItemToInventory_Server]
+    L -->|Server Processes| M[Server Adds Item]
+    M -->|Callback to Client| N[PostItemAdded]
+    N -->|Client-side Handling| O[PostItemAdded_Client]
 
-    H[RemoveItemFromInventory_Implementation] -->|Not Authority| I(RemoveItemFromInventory_Server)
-    H -->|Authority| J[Process Remove Item Logic]
-    J --> K{Item Removed Successfully?}
-    K -->|Yes| L[Broadcast OnItemRemoved]
-    L --> M[Broadcast OnInventoryUpdated]
-    K -->|No| N[Handle Failure]
+    D --> P[RemoveItemFromInventory_Implementation]
+    P -->|Check Authority| Q[Server or Local Decision]
+    Q -->|Local| R[Remove Locally]
+    R --> S[Check Remove Conditions]
+    S -->|Success| T[Broadcast OnItemRemoved]
+    T --> U[Broadcast OnInventoryUpdated]
+    S -->|Failure| V[Handle Remove Failure]
+    Q -->|Server| W[RemoveItemFromInventory_Server]
+    W -->|Server Processes| X[Server Removes Item]
+    X -->|Callback to Client| Y[PostItemRemoved]
+    Y -->|Client-side Handling| Z[PostItemRemoved_Client]
 
-    O[ReduceItemInInventory_Implementation] -->|Not Authority| P(ReduceItemInInventory_Server)
-    O -->|Authority| Q[Process Reduce Item Quantity Logic]
-    Q --> R{Item Quantity Reduced Successfully?}
-    R -->|Yes| S[Broadcast OnItemUpdated]
-    S --> T[Broadcast OnInventoryUpdated]
-    R -->|No| U[Handle Failure]
+    D --> AA[ReduceItemInInventory_Implementation]
+    AA -->|Check Authority| AB[Server or Local Decision]
+    AB -->|Local| AC[Reduce Locally]
+    AC --> AD[Check Reduce Conditions]
+    AD -->|Success| AE[Broadcast OnItemUpdated]
+    AE --> AF[Broadcast OnInventoryUpdated]
+    AD -->|Failure| AG[Handle Reduce Failure]
+    AB -->|Server| AH[ReduceItemInInventory_Server]
+    AH -->|Server Processes| AI[Server Reduces Item Quantity]
+    AI -->|Callback to Client| AJ[PostItemUpdated]
+    AJ -->|Client-side Handling| AK[PostItemUpdated_Client]
 
-    B --> V[Server Processes Add Item]
-    I --> W[Server Processes Remove Item]
-    P --> X[Server Processes Reduce Item Quantity]
-    V --> E
-    W --> L
-    X --> S
-
-    Y[Client Functions] --> Z[PostItemAdded_Client]
-    Y --> AA[PostItemRemoved_Client]
-    Y --> AB[PostItemUpdated_Client]
+    D --> AL[OnRep_Items]
+    AL --> AM[Process Replicated Changes]
+    AM --> AN[Update World Context]
+    AN --> AO[Update Owning Inventory]
 ```
