@@ -77,8 +77,8 @@ graph TD
     Q -->|No Authority| R[ReduceItemInInventory_Server]
     Q -->|Has Authority| S[Execute Reduce Item Logic]
     S -->|Check Remaining Quantity| T[Quantity > 0 or <= 0]
-    T -->|> 0| U[OnItemUpdated Event]
-    T -->|<= 0| K[Trigger Remove Item Logic]
+    T -->|> 0| U2[OnItemUpdated Event]
+    T -->|<= 0| K2[Trigger Remove Item Logic]
 
     D -.->|Network Communication| E
     M -.->|Network Communication| N
