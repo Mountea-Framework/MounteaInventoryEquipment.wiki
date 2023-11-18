@@ -103,35 +103,33 @@ graph TD
 ```mermaid
 graph TD
     A[Start] -->|Function Call| B[CalculateAddAmount]
-    B --> C[Determine Max Stack Size]
-    B --> D[Calculate Addable Quantity]
+    B -->|Determine Max Stack Size| C[DetermineMaxStackSize]
 
-    A1[Start] -->|Function Call| E[FindEmptySlot]
-    E --> F[Search Empty Slot]
-    E -->|Slot Found or Not Found| G[Return Slot Index or INDEX_NONE]
+    A2[Start] -->|Function Call| D[FindEmptySlot]
+    D -->|Search Empty Slot| E[Return Slot Index or INDEX_NONE]
 
-    A2[Start] -->|Function Call| H[MakeNewSlot]
-    H --> I[Create New Slot]
-    H --> J[Update Stacks in New Slot]
-    J -->|Update Stacks| B
+    A3[Start] -->|Function Call| F[MakeNewSlot]
+    F -->|Create New Slot| G[UpdateStacksInSlot]
+    G -->|Update Stacks| B
 
-    A3[Start] -->|Function Call| K[UpdateStacksInSlot]
-    K --> L[Update Existing Stacks]
-    K --> M[Create New Stacks if Needed]
-    M -->|Update Stacks| B
+    A4[Start] -->|Function Call| H[UpdateStacksInSlot]
+    H -->|Update Existing Stacks| I[ReduceQuantityInStacks]
+    I --> J[Remove Empty Stacks]
+    H -->|Create New Stacks if Needed| K[UpdateStack]
+    K -->|Update Stack Quantity| I
 
-    A4[Start] -->|Function Call| N[ReduceQuantityInStacks]
-    N --> O[Sort Stacks by Quantity]
-    N --> P[Reduce Quantity in Each Stack]
-    P --> Q[Remove Empty Stacks]
+    A5[Start] -->|Function Call| L[ReduceQuantityInStacks]
+    L --> M[Sort Stacks by Quantity]
+    L --> N[Reduce Quantity in Each Stack]
+    N -->|Remove Empty Stacks| J
 
-    A5[Start] -->|Function Call| R[UpdateStack]
-    R -->|Find Existing Stack| S[Update Existing Stack Quantity]
-    S -->|Update Stack| T[Adjust Remaining Quantity]
-    R -->|No Existing Stack| U[Create New Stack]
-    U -->|Update Stack| T
+    A6[Start] -->|Function Call| O[UpdateStack]
+    O -->|Find Existing Stack| P[Update Existing Stack Quantity]
+    P -->|Adjust Remaining Quantity| Q[Create New Stack]
+    Q -->|Update Stack| I
 
-    A6[Start] -->|Function Call| V[IsItemValid]
-    V --> W[Check Item Validity]
-    V --> X[Return Validity Status]
+    A7[Start] -->|Function Call| R[IsItemValid]
+    R --> S[Check Item Validity]
+    R -->|Return Validity Status| T[End]
+
 ```
