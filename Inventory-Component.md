@@ -54,6 +54,8 @@ The Inventory Component is a crucial part of the game that manages all the items
 
 
 ## Flow
+
+### Inventory Component Functions
 ```mermaid
 graph TD
     A[Start] -->|Function Call| B[AddItemToInventory_Implementation]
@@ -94,4 +96,42 @@ graph TD
     X -->|No Authority| Y[RequestNetworkRefresh_Server]
     X -->|Has Authority| Z[Refresh Inventory Key]
     Y -.->|Network Communication| Z
+
+```
+
+### Helper Functions
+```mermaid
+graph TD
+    A[Start] -->|Function Call| B[CalculateAddAmount]
+    B --> C[Determine Max Stack Size]
+    B --> D[Calculate Addable Quantity]
+
+    A1[Start] -->|Function Call| E[FindEmptySlot]
+    E --> F[Search Empty Slot]
+    E -->|Slot Found or Not Found| G[Return Slot Index or INDEX_NONE]
+
+    A2[Start] -->|Function Call| H[MakeNewSlot]
+    H --> I[Create New Slot]
+    H --> J[Update Stacks in New Slot]
+    J -->|Update Stacks| B
+
+    A3[Start] -->|Function Call| K[UpdateStacksInSlot]
+    K --> L[Update Existing Stacks]
+    K --> M[Create New Stacks if Needed]
+    M -->|Update Stacks| B
+
+    A4[Start] -->|Function Call| N[ReduceQuantityInStacks]
+    N --> O[Sort Stacks by Quantity]
+    N --> P[Reduce Quantity in Each Stack]
+    P --> Q[Remove Empty Stacks]
+
+    A5[Start] -->|Function Call| R[UpdateStack]
+    R -->|Find Existing Stack| S[Update Existing Stack Quantity]
+    S -->|Update Stack| T[Adjust Remaining Quantity]
+    R -->|No Existing Stack| U[Create New Stack]
+    U -->|Update Stack| T
+
+    A6[Start] -->|Function Call| V[IsItemValid]
+    V --> W[Check Item Validity]
+    V --> X[Return Validity Status]
 ```
