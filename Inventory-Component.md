@@ -63,24 +63,35 @@ graph TD
     E -->|Search for Existing Item| F[Existing Item Check]
     F -->|Exists| G[Update Existing Item]
     F -->|Doesn't Exist| H[Create New Item]
-    G --> U[OnItemUpdated Event]
-    H --> J[OnItemAdded Event]
+    G --> I[OnItemUpdated Broadcast]
+    H --> J[OnItemAdded Broadcast]
+    I -->|Client-side Event| I2[PostItemUpdated_Client]
+    J -->|Client-side Event| J2[PostItemAdded_Client]
 
     A -->|Function Call| K[RemoveItemFromInventory_Implementation]
     K -->|Validate Request| L[Check Authority]
     L -->|No Authority| M[RemoveItemFromInventory_Server]
     L -->|Has Authority| N[Execute Remove Item Logic]
-    N --> O[OnItemRemoved Event]
+    N --> O[OnItemRemoved Broadcast]
+    O -->|Client-side Event| O2[PostItemRemoved_Client]
 
     A -->|Function Call| P[ReduceItemInInventory_Implementation]
     P -->|Validate Request| Q[Check Authority]
     Q -->|No Authority| R[ReduceItemInInventory_Server]
     Q -->|Has Authority| S[Execute Reduce Item Logic]
     S -->|Check Remaining Quantity| T[Quantity > 0 or <= 0]
-    T -->|> 0| U2[OnItemUpdated Event]
-    T -->|<= 0| K2[Trigger Remove Item Logic]
+    T -->|> 0| U[OnItemUpdated Broadcast]
+    T -->|<= 0| V[Trigger Remove Item Logic]
+    U -->|Client-side Event| U2[PostItemUpdated_Client]
+    V -->|Triggers| K
 
     D -.->|Network Communication| E
     M -.->|Network Communication| N
     R -.->|Network Communication| S
+
+    A -->|Function Call| W[RequestNetworkRefresh]
+    W -->|Check Authority| X[Authority Check]
+    X -->|No Authority| Y[RequestNetworkRefresh_Server]
+    X -->|Has Authority| Z[Refresh Inventory Key]
+    Y -.->|Network Communication| Z
 ```
