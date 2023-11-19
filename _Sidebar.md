@@ -3,10 +3,10 @@
 * [Home](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Home)
 * * [Roadmap](https://github.com/orgs/Mountea-Framework/projects/1)
 * * [Inventory Setup](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/How-to-Setup-Inventory)
-* * [Components](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Components)
+* * Components
 * * * [Inventory Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Component) 
 * * * [Pickup & Loot Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Looting-Component)
-* * [Objects](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Objects)
+* * Objects
 * * * [Inventory Item](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Object)
 * * * * [Inventory Item (Money)](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Item-Money)
 * * * [Instanced Inventory Item](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Instanced-Inventory-Item)
