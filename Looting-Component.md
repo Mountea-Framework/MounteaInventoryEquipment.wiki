@@ -35,3 +35,34 @@ In an online game, keeping everyone's game experience synchronized is crucial.
 ## Conclusion
 
 The Pickup and Loot system is an essential part of the game's interactive experience. It lets players explore and gather items from the game world, enriching their adventure and providing a sense of achievement and progress. Whether you're a brave warrior collecting spoils from a battle or a curious explorer uncovering ancient relics, this system makes each discovery exciting and rewarding.
+
+## Flow
+```mermaid
+graph TD
+
+    Start[Start] -->|Player interacts with loot source| GetSourceInventory[Get Source Inventory]
+
+    GetSourceInventory --> CheckAuthority[Check Authority]
+    CheckAuthority -->|Authority? Yes| CanLootItem[Can Loot Item?]
+    CheckAuthority -->|Authority? No| ServerRequest[Server Request]
+
+    CanLootItem -->|Can loot? Yes| LootLogic[Loot Item Logic]
+    CanLootItem -->|Can loot? No| Forbidden[Forbidden Action]
+
+    LootLogic --> UpdateInventories[Update Inventories]
+    UpdateInventories -->|Single Item| LootItem[Loot Item]
+    UpdateInventories -->|Multiple Items| LootAllItems[Loot All Items]
+
+    LootItem --> NotifyServer[Notify Server of Loot]
+    LootAllItems --> NotifyServer
+
+    NotifyServer --> End[End]
+
+    ServerRequest --> ServerValidation[Server-side Validation]
+    ServerValidation -->|Valid| ServerLootLogic[Server Loot Item Logic]
+    ServerValidation -->|Invalid| Forbidden
+
+    ServerLootLogic --> ServerUpdateInventories[Server Update Inventories]
+    ServerUpdateInventories --> ServerNotify[Server Notify Client]
+    ServerNotify --> End
+```
