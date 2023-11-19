@@ -15,8 +15,4 @@
 * * * [Data Assets](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Data-Assets)
 * * * * [Inventory Category](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Category)
 * * * * [Inventory Rarity](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Rarity)
-* * [Interfaces](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Interfaces)
-* * * [Actor Inventory Interface](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Actor-Inventory-Interface)
-* * * [Actor Inventory Spawnable Interface](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/ActorInventorySpawnableInterface)
-* * [Collision Setup](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Collision-Setup)
 * [Event's System](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-&-Equipment-Events-System)
