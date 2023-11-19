@@ -55,6 +55,7 @@ graph TD
 
     LootItem --> NotifyServer[Notify Server of Loot]
     LootAllItems --> NotifyServer
+    NotifyServer --> ServerRequest 
 
     ServerRequest --> ServerValidation[Server-side Validation]
     ServerValidation -->|Valid| ServerLootLogic[Server Loot Item Logic]
