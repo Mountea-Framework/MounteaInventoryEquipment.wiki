@@ -40,14 +40,14 @@ The Pickup and Loot system is an essential part of the game's interactive experi
 ```mermaid
 graph TD
 
-    Start[Start] -->|Player interacts with loot source| GetSourceInventory[Get Source Inventory]
+    Start[Start] -->|Player interacts with loot source| SetSourceInventory[Set Source Inventory]
 
-    GetSourceInventory --> CheckAuthority[Check Authority]
-    CheckAuthority -->|Authority? Yes| CanLootItem[Can Loot Item?]
-    CheckAuthority -->|Authority? No| ServerRequest[Server Request]
+    SetSourceInventory --> CheckAuthority[Check Authority]
+    CheckAuthority -->|Authority? Yes| SetSourceInventory_Server[SetSourceInventory]
+    CheckAuthority -->|Authority? No| SetSourceInventory[SetSourceInventory Server]
 
     CanLootItem -->|Can loot? Yes| LootLogic[Loot Item Logic]
-    CanLootItem -->|Can loot? No| Forbidden[Forbidden Action]
+    CanLootItem -->|Can loot? No| Forbidden2[Forbidden Action]
 
     LootLogic --> UpdateInventories[Update Inventories]
     UpdateInventories -->|Single Item| LootItem[Loot Item]
@@ -56,13 +56,10 @@ graph TD
     LootItem --> NotifyServer[Notify Server of Loot]
     LootAllItems --> NotifyServer
 
-    NotifyServer --> End[End]
-
     ServerRequest --> ServerValidation[Server-side Validation]
     ServerValidation -->|Valid| ServerLootLogic[Server Loot Item Logic]
     ServerValidation -->|Invalid| Forbidden
 
     ServerLootLogic --> ServerUpdateInventories[Server Update Inventories]
     ServerUpdateInventories --> ServerNotify[Server Notify Client]
-    ServerNotify --> End
 ```
