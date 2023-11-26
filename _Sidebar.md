@@ -15,4 +15,10 @@
 * * * [Data Assets](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Data-Assets)
 * * * * [Inventory Category](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Category)
 * * * * [Inventory Rarity](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Rarity)
+* * Settings
+* * * Inventory & Equipment Settings
+* * * * Theme Config
+* * * * * Content Theme Config
+* * * * [Defaults Config](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Defaults-Config)
+* * * Inventory & Equipment Settings (Editor)
 * [Event's System](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-&-Equipment-Events-System)
