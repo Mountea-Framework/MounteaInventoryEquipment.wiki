@@ -6,6 +6,7 @@
 * * Components
 * * * [Inventory Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Component) 
 * * * [Pickup & Loot Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Looting-Component)
+* * * [Equipment Component](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Equipment-Component)
 * * Objects
 * * * [Inventory Item](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Item-Object)
 * * * * [Inventory Item (Money)](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Inventory-Item-Money)
