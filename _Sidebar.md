@@ -18,6 +18,7 @@
 * * * * [Inventory Rarity](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Inventory-Rarity)
 * * Settings
 * * * Inventory & Equipment Settings
+* * * * [Settings Configuration](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Settings-Config)
 * * * * Theme Config
 * * * * * Content Theme Config
 * * * * [Defaults Config](https://github.com/Mountea-Framework/MounteaInventoryEquipment/wiki/Defaults-Config)
